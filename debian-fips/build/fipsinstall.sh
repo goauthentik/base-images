@@ -7,7 +7,7 @@ fips_module_path="${modules_dir}/fips.so"
 
 cp /output-fips/fips.so ${fips_module_path}
 
-openssl fipsinstall -out /etc/ssl/fipsmodule.cnf -module ${fips_module_path}
+openssl fipsinstall -pedantic -out /etc/ssl/fipsmodule.cnf -module ${fips_module_path}
 
 apt-get update
 apt-get install -y --no-install-recommends patch
