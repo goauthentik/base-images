@@ -40,7 +40,7 @@ jobs:
         version:
           - "3.13.9" # renovate: python
           - "3.14.11" # renovate: python
-          - "3.15.2" # renovate: python
+          - "3.15.3" # renovate: python
         freethreading:
           - ""
           - "-freethreading"
