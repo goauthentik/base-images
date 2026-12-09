@@ -17,7 +17,7 @@ DEBIAN_CODENAME = trixie
 # renovate: suite=trixie depName=openssl
 OPENSSL_VERSION = 3.5.10-1~deb13u1
 # https://openssl-library.org/source/
-OPENSSL_FIPS_MODULE_VERSION = 3.1.2
+OPENSSL_FIPS_MODULE_VERSION = 3.5.9
 OPENSSL_VERSION_SUFFIX = ak-fips
 # https://www.python.org/doc/versions/
 PYTHON_VERSION = 3.14.6
